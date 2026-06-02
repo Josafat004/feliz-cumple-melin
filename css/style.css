@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:ital,wght@1,600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d12;
+    background-image: radial-gradient(circle at top right, #3a1c27, #0d0d12 60%);
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.screen {
+    display: none; /* Oculta todas las pantallas por defecto */
+    width: 100%;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.screen.active {
+    display: flex;
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 600px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #e5a9a9; /* Rose Gold */
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #e5a9a9;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+/* Botones Modernos */
+.btn-glow {
+    background: linear-gradient(45deg, #d47277, #b84556);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-family: 'Poppins', sans-serif;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px rgba(212, 114, 119, 0.4);
+    margin-top: 20px;
+}
+
+.btn-glow:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(212, 114, 119, 0.7);
+}
+
+/* Pantalla 2: Terminal */
+.terminal-card {
+    background: #050505;
+    border: 1px solid #333;
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    text-align: left;
+    font-family: monospace;
+    color: #4af626; /* Letra verde tipo hacker */
+}
+
+.hidden { display: none !important; }
+
+#progress-bar {
+    width: 100%;
+    height: 15px;
+    background: #222;
+    border-radius: 5px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: #4af626;
+    transition: width 0.1s linear;
+}
+
+.match-text {
+    color: #e5a9a9;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Pantalla 3: Galería */
+.gallery-container {
+    max-width: 900px;
+    width: 100%;
+}
+
+.grid-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+    max-height: 60vh;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+.grid-gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    border: 2px solid rgba(229, 169, 169, 0.3);
+}
+
+.grid-gallery img:hover {
+    transform: scale(1.05);
+    border-color: #e5a9a9;
+}
+
+/* Pantalla 4: Lista */
+.list-card ul {
+    list-style: none;
+    text-align: left;
+    font-size: 1.1rem;
+    line-height: 2;
+}
+
+/* Pantalla 5: Video */
+.custom-video {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    border: 2px solid #e5a9a9;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* Pantalla 6: Carta */
+.letter-card p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+.signature {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #e5a9a9;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Optimización para Celulares (Media Query) --- */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem; /* Texto un poco más pequeño para que no se desborde */
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .glass-card {
+        padding: 25px 15px; /* Menos espacio interno para aprovechar la pantalla */
+        width: 100%;
+    }
+
+    .terminal-card {
+        padding: 15px;
+        font-size: 0.9rem;
+    }
+
+    .grid-gallery {
+        grid-template-columns: repeat(2, 1fr); /* Fuerza 2 columnas de fotos fijas en celular */
+        gap: 10px;
+        max-height: 50vh; /* Controla la altura para que no empuje el botón hacia abajo */
+    }
+
+    .grid-gallery img {
+        height: 120px; /* Fotos un poco más pequeñas para que quepan bien */
+    }
+    
+    .custom-video {
+        max-width: 100%;
+    }
+}

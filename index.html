@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Melin ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <audio id="bg-music" src="music/Felipe Peláez, Manuel Julián - Mi Celosa Hermosa (Video Oficial).mp3" loop></audio>
+
+    <section id="screen-1" class="screen active">
+        <div class="glass-card">
+            <h1>Feliz Cumpleaños, Melin Esmita Bravo Velásquez 🎉</h1>
+            <p class="subtitle">¡Felices 21 años, Amor de mi vida!</p>
+            <button id="btn-start" class="btn-glow">Comenzar mi sorpresa ❤️</button>
+        </div>
+    </section>
+
+    <section id="screen-2" class="screen">
+        <div class="terminal-card">
+            <p id="term-text1" class="hidden">> Iniciando sistema...</p>
+            <p id="term-text2" class="hidden">> Buscando a la cumpleañera más especial...</p>
+            <div id="progress-bar" class="hidden">
+                <div class="progress-fill"></div>
+            </div>
+            <p id="term-percent" class="hidden">0%</p>
+            <p id="term-text3" class="hidden match-text">❤️ ¡Resultado encontrado! Hoy celebramos a una mujer increíble ❤️</p>
+            <button id="btn-next-2" class="btn-glow hidden" style="margin-top: 20px;">Ver sorpresa</button>
+        </div>
+    </section>
+
+    <section id="screen-3" class="screen">
+        <div class="gallery-container">
+            <h2>Nuestros Momentos ✨</h2>
+            <div class="grid-gallery">
+                <img src="img/WhatsApp Image 2026-05-30 at 16.16.41.jpeg" alt="Foto 1">
+                <img src="img/WhatsApp Image 2026-05-30 at 16.16.41 (1).jpeg" alt="Foto 2">
+                <img src="img/WhatsApp Image 2026-05-30 at 16.16.41 (3).jpeg" alt="Foto 3">
+                <img src="img/WhatsApp Image 2026-05-30 at 16.16.41 (4).jpeg" alt="Foto 4">
+                <img src="img/WhatsApp Image 2026-05-30 at 16.16.41 (6).jpeg" alt="Foto 5">
+                <img src="img/WhatsApp Image 2026-05-30 at 16.16.42.jpeg" alt="Foto 6">
+                <img src="img/WhatsApp Image 2026-05-30 at 16.16.42 (2).jpeg" alt="Foto 7">
+                <img src="img/WhatsApp Image 2026-05-30 at 16.16.42 (4).jpeg" alt="Foto 8">
+                <img src="img/WhatsApp Image 2026-05-30 at 16.16.42 (6).jpeg" alt="Foto 9">
+                <img src="./img/WhatsApp Image 2026-05-30 at 16.16.39.jpeg" alt="Foto 10">
+            </div>
+            <button class="btn-glow btn-next" data-target="screen-4">Siguiente ❤️</button>
+        </div>
+    </section>
+
+    <section id="screen-4" class="screen">
+        <div class="glass-card list-card">
+            <h2>Lo que admiro de ti 💎</h2>
+            <ul>
+                <li>✨ Tu sonrisa que ilumina mis días.</li>
+                <li>🧠 Tu inteligencia y perseverancia.</li>
+                <li>❤️ Tu corazón noble.</li>
+                <li>🥰 Tu forma de hacer feliz a quienes te rodean.</li>
+            </ul>
+            <!-- Apunta de nuevo a screen-5 para mostrar el video -->
+            <button class="btn-glow btn-next" data-target="screen-5">Siguiente ❤️</button>
+        </div>
+    </section>
+
+    <section id="screen-5" class="screen">
+        <div class="glass-card">
+            <h2>Un mensaje para ti 🎥</h2>
+            <!-- Agregué el id="my-video" y la doble extensión en el src -->
+            <video id="my-video" controls class="custom-video">
+                <source src="video/mensaje-josafat.mp4.mp4" type="video/mp4">
+                Tu navegador no soporta videos.
+            </video>
+            <br>
+            <button class="btn-glow btn-next" data-target="screen-6">El final ❤️</button>
+        </div>
+    </section>
+
+    <section id="screen-6" class="screen">
+        <div class="glass-card letter-card">
+            <h2>Felices 21, Mi Amor 🎂</h2>
+            <p>
+                Quería hacerte algo único porque tú eres única para mí. 
+                Espero que esta pequeña sorpresa hecha con todo mi amor te haya sacado una sonrisa. 
+                Que este nuevo año de vida esté lleno de éxitos, alegría y que sigamos sumando recuerdos juntos.
+            </p>
+            <h3 class="signature">Te amo ❤️<br>— Josafat Pinargote</h3>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
